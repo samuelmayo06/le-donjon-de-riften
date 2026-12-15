@@ -1,0 +1,31 @@
+.arriere-plan-pont-leve {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../../img/pont-leve-08.png");
+  background-size: cover;
+  background-position: center;
+  z-index: -100;
+}
+
+.consignes-haut {
+  color: white;
+  font-family: "MedievalSharp", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+  position: fixed;
+  width: 100%;
+  text-align: center;
+}
+
+.levier {
+  position: fixed;
+  top: 35vh;
+  left: 127vh;
+  right: 90vh;
+  font-size: 30px;
+  opacity: 0;
+}

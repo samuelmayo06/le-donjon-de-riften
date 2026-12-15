@@ -1,0 +1,69 @@
+.arriere-plan-piece {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../../img/piece-05.png");
+  background-size: cover;
+  background-position: center;
+  z-index: -100;
+}
+
+.consignes-haut {
+  color: white;
+  font-family: "MedievalSharp", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+  position: fixed;
+  width: 100%;
+  text-align: center;
+}
+
+.anagramme {
+  position: fixed;
+  top: 85vh;
+  left: 170vh;
+  color: white;
+  font-family: "MedievalSharp", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 40px;
+  text-align: center;
+  opacity: 0;
+}
+
+.anagramme:hover {
+  color: white;
+  opacity: 100;
+}
+
+.retour-croisement {
+  position: fixed;
+  top: 88vh;
+  left: 80vh;
+  right: 67vh;
+  text-align: center;
+  font-size: 40px;
+  opacity: 100;
+  font-weight: bold;
+  color: white;
+  font-family: "MedievalSharp", cursive;
+  text-decoration: none;
+}
+
+.cache {
+  position: fixed;
+  top: 76vh;
+  left: 172vh;
+  text-decoration: none;
+  font-size: large;
+  opacity: 0;
+  right: 15vh;
+}
+
+.cache:hover {
+  color: white;
+  opacity: 100;
+}

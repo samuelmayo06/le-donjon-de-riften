@@ -1,0 +1,71 @@
+.arriere-plan-croisement {
+  background-image: url("../../img/croisement-03.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: fixed;
+  margin-right: auto;
+  margin-left: auto;
+  width: 100%;
+  height: 100%;
+  z-index: -100;
+}
+
+.consignes-haut {
+  color: white;
+  font-family: "MedievalSharp", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+  position: fixed;
+  width: 100%;
+  text-align: center;
+}
+
+.piece {
+  position: fixed;
+  top: 47vh;
+  left: 94vh;
+  text-align: center;
+  font-size: 40px;
+  opacity: 0;
+  font-family: "MedievalSharp", cursive;
+  text-decoration: none;
+}
+
+.piece:hover {
+  color: white;
+  opacity: 100;
+}
+
+.cul-de-sac {
+  opacity: 0;
+  position: fixed;
+  top: 47vh;
+  left: 170vh;
+  font-size: 40px;
+  font-family: "MedievalSharp", cursive;
+  text-align: center;
+  text-decoration: none;
+}
+
+.cul-de-sac:hover {
+  color: white;
+  opacity: 100;
+}
+
+.cadenas {
+  position: fixed;
+  top: 47vh;
+  right: 150vh;
+  text-align: center;
+  font-size: 40px;
+  font-family: "MedievalSharp", cursive;
+  text-decoration: none;
+  opacity: 0;
+}
+
+.cadenas:hover {
+  color: white;
+  opacity: 100;
+}
